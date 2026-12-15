@@ -34,7 +34,29 @@ um pouco de cada universo da computação. Estou no 5° período.
   <img src="https://img.shields.io/badge/HTML5-8B3A62?style=for-the-badge&logo=html5&logoColor=FFB5C5" alt="HTML" />
   <img src="https://img.shields.io/badge/CSS3-FFB5C5?style=for-the-badge&logo=css3&logoColor=8B3A62" alt="CSS" />
 </p>
- 
+
+ ## ➳ Projetos no Programa Campus Inteligente
+
+### ◎ Muzambinho Recicla
+Aplicação web de educação ambiental, desenvolvida para incentivar a reciclagem em Muzambinho/MG. A ideia foi inspirada em iniciativas como o Cataki e o Recicla ++ e foi aplicada inicialmente na **E.E. Cesário Coimbra**, com o objetivo de conscientizar os alunos de forma prática e interativa.
+
+**Principais funcionalidades:**
+- Página com os materiais recicláveis aceitos (Para os alunos levarem à escola);
+- Quizzes educativos;
+- Elementos de gamificação para estimular a participação dos estudantes;
+- Entre outros recursos.
+
+**Tecnologias:** `Python` · `Django`
+
+### ◎ Sanidade Pecuária
+Integração desenvolvida em uma aplicação já existente, usada para registrar e cadastrar os animais confinados no **Campus Muzambinho**. O sistema permite filtrar os animais por setor (bovinocultura, suinocultura etc.) e conta com uma aba para auxiliar no controle da **saúde e da alimentação** de cada animal.
+
+**Minha contribuição:** Desenvolvimento do Software (separado) com o objetivo de incluir a página de saúde e alimentação do animal. 
+- Dashboard resumido;
+- Página de registros (Aplicação, Medicações, Tratamentos, Ocorrências Sanitárias, entre outros);
+- Emissão dos relatórios por PDF ou arquivo xlsx. 
+**Tecnologias:** `Python` · `Django`
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFB5C5,100:8B3A62" width="100%" alt="" />
  
 ## ➳ Estatísticas
