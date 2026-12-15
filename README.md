@@ -54,7 +54,8 @@ Integração desenvolvida em uma aplicação já existente, usada para registrar
 **Minha contribuição:** Desenvolvimento do Software (separado) com o objetivo de incluir a página de saúde e alimentação do animal. 
 - Dashboard resumido;
 - Página de registros (Aplicação, Medicações, Tratamentos, Ocorrências Sanitárias, entre outros);
-- Emissão dos relatórios por PDF ou arquivo xlsx. 
+- Emissão dos relatórios por PDF ou arquivo xlsx.
+  
 **Tecnologias:** `Python` · `Django`
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFB5C5,100:8B3A62" width="100%" alt="" />
