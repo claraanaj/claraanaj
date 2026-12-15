@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFB5C5,100:8B3A62&text=Oi%2C%20eu%20sou%20a%20Ana!&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Estudante%20de%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o&descSize=20&descAlignY=58&animation=fadeIn" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFB5C5,100:8B3A62&text=Ol%C3%A1%2C%20seja%20bem%20vindo!&fontColor=FFFFFF&fontSize=48&fontAlignY=50&animation=fadeIn" alt="Banner" />
 </div>
  
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B3A62&center=true&vCenter=true&width=520&lines=Aprendendo+a+programar+%F0%9F%92%97;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%F0%9F%92%BB;Transformando+caf%C3%A9+em+c%C3%B3digo+%E2%98%95" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B3A62&center=true&vCenter=true&width=520&lines=Prazer%2C+sou+a+Ana+Clara!" alt="Typing SVG" />
 </div>
  
 <br>
