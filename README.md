@@ -20,7 +20,7 @@
 ## ➳ Sobre mim
  
 Sou estudante de **Ciência da Computação** no Insituto Federal Campus Muzambinho e sigo aprendendo 
-um pouco de cada universo da computação. No momento, estou no 5° período. 
+um pouco de cada universo da computação. No momento estou no 5° período. 
  
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFB5C5,100:8B3A62" width="100%" alt="" />
  
