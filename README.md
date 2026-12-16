@@ -37,8 +37,6 @@ Aplicação web de educação ambiental, desenvolvida para incentivar a reciclag
 
 ## ➳ Algumas experiências
 
-**Tecnologias:** `Python` · `Django`
-
 ### Linguagens de programação
 <img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,php&perline=6" alt="Linguagens" />
 
