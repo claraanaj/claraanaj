@@ -48,6 +48,39 @@ Aplicação web de educação ambiental, desenvolvida para incentivar a reciclag
 
 **Tecnologias:** `Python` · `Django`
 
+### Linguagens de programação
+<img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,php&perline=6" alt="Linguagens" />
+
+### Frameworks e desenvolvimento
+<img src="https://skillicons.dev/icons?i=spring,django,react,html,css&perline=5" alt="Frameworks" />
+
+### Bancos de dados
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&perline=3" alt="Bancos de dados" />
+
+### Ferramentas e sistemas embarcados
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,arduino&perline=5" alt="Ferramentas" />
+
+<br>
+
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+<img src="https://img.shields.io/badge/YOLO-7B2FBE?style=for-the-badge" alt="YOLO" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFB5C5,100:8B3A62" width="100%" alt="" />
+
+## 📬 Redes sociais
+
+<p>
+  <a href="https://www.linkedin.com/in/SEU-LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-8B3A62?style=for-the-badge&logo=linkedin&logoColor=FFB5C5" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/SEU-INSTAGRAM" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-FFB5C5?style=for-the-badge&logo=instagram&logoColor=8B3A62" alt="Instagram" />
+  </a>
+  <a href="mailto:SEU-EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-8B3A62?style=for-the-badge&logo=gmail&logoColor=FFB5C5" alt="Email" />
+  </a>
+</p>
+
 ### ◎ Sanidade Pecuária
 Integração desenvolvida em uma aplicação já existente, usada para registrar e cadastrar os animais confinados no **Campus Muzambinho**. O sistema permite filtrar os animais por setor (bovinocultura, suinocultura etc.) e conta com uma aba para auxiliar no controle da **saúde e da alimentação** de cada animal.
 
