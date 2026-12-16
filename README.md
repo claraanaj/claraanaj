@@ -57,17 +57,17 @@ Aplicação web de educação ambiental, desenvolvida para incentivar a reciclag
 ### Bancos de dados
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&perline=3" alt="Bancos de dados" />
 
-### Ferramentas e sistemas embarcados
-<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,arduino&perline=5" alt="Ferramentas" />
+### Ferramentas
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse&perline=4" alt="Ferramentas" />
 
 <br>
 
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-<img src="https://img.shields.io/badge/YOLO-7B2FBE?style=for-the-badge" alt="YOLO" />
+<img src="https://img.shields.io/badge/GitHub%20Copilot-8B3A62?style=for-the-badge&logo=githubcopilot&logoColor=FFB5C5" alt="GitHub Copilot" />
+<img src="https://img.shields.io/badge/Insomnia-FFB5C5?style=for-the-badge&logo=insomnia&logoColor=8B3A62" alt="Insomnia" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFB5C5,100:8B3A62" width="100%" alt="" />
 
-## 📬 Redes sociais
+## Redes sociais
 
 <p>
   <a href="https://www.linkedin.com/in/SEU-LINKEDIN" target="_blank">
