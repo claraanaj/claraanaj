@@ -5,15 +5,7 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B3A62&center=true&vCenter=true&width=520&lines=Prazer%2C+sou+a+Ana+Clara!" alt="Typing SVG" />
 </div>
- 
-<br>
- 
-<div align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTR1bXQ2emlla3ZuejdqOGg3NXp6NmJsbHFsNTlsaGtzMXJ1NXFmdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3WW4Zm1F2MeoU/giphy.gif" width="300" alt="GIF" />
-</div>
- 
-<br>
- 
+  
 <!-- Divisor em gradiente -->
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFB5C5,100:8B3A62" width="100%" alt="" />
  
