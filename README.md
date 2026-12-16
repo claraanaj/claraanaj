@@ -23,17 +23,6 @@ Sou estudante de **Ciência da Computação** no Insituto Federal Campus Muzambi
 um pouco de cada universo da computação. Estou no 5° período. 
  
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFB5C5,100:8B3A62" width="100%" alt="" />
- 
-## ➳ Algumas experiências
- 
-<p>
-  <img src="https://img.shields.io/badge/Python-8B3A62?style=for-the-badge&logo=python&logoColor=FFB5C5" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-FFB5C5?style=for-the-badge&logo=openjdk&logoColor=8B3A62" alt="Java" />
-  <img src="https://img.shields.io/badge/Git-8B3A62?style=for-the-badge&logo=git&logoColor=FFB5C5" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-FFB5C5?style=for-the-badge&logo=github&logoColor=8B3A62" alt="GitHub" />
-  <img src="https://img.shields.io/badge/HTML5-8B3A62?style=for-the-badge&logo=html5&logoColor=FFB5C5" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-FFB5C5?style=for-the-badge&logo=css3&logoColor=8B3A62" alt="CSS" />
-</p>
 
  ## ➳ Projetos no Programa Campus Inteligente
 
@@ -45,6 +34,8 @@ Aplicação web de educação ambiental, desenvolvida para incentivar a reciclag
 - Quizzes educativos;
 - Elementos de gamificação para estimular a participação dos estudantes;
 - Entre outros recursos.
+
+## ➳ Algumas experiências
 
 **Tecnologias:** `Python` · `Django`
 
