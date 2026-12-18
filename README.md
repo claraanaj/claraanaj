@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFB5C5,100:8B3A62&text=Ol%C3%A1%2C%20seja%20bem%20vindo!&fontColor=FFFFFF&fontSize=48&fontAlignY=50&animation=fadeIn" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:#BEBEBE,100:8B3A62&text=Ol%C3%A1%2C%20seja%20bem%20vindo!&fontColor=FFFFFF&fontSize=48&fontAlignY=50&animation=fadeIn" alt="Banner" />
 </div>
  
 <div align="center">
